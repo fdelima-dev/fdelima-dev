@@ -15,7 +15,7 @@ Desenvolvedor apaixonado por tecnologia, construção de aplicações e aprendiz
 </p>
 💻 Linguagens
 
-<p align="left"> <img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript" /> <img src="https://skillicons.dev/icons?i=ts" height="45" alt="TypeScript" />  <img src="https://skillicons.dev/icons?i=nestjs" /> <img src="https://skillicons.dev/icons?i=php" alt="PHP"> <img src="https://skillicons.dev/icons?i=java" alt="Java"> <img src="https://skillicons.dev/icons?i=python" alt="Python"></p>
+<p align="left"> <img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript" /> <img src="https://skillicons.dev/icons?i=ts" height="45" alt="TypeScript" /> <img src="https://skillicons.dev/icons?i=php" alt="PHP"> <img src="https://skillicons.dev/icons?i=java" alt="Java"> <img src="https://skillicons.dev/icons?i=python" alt="Python"></p>
 
 📱 Mobile
 <p align="left">
