@@ -17,6 +17,9 @@ Desenvolvedor apaixonado por tecnologia, construção de aplicações e aprendiz
 
 <p align="left"> <img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript" /> <img src="https://skillicons.dev/icons?i=ts" height="45" alt="TypeScript" /> <img src="https://skillicons.dev/icons?i=php" alt="PHP"> <img src="https://skillicons.dev/icons?i=java" alt="Java"> <img src="https://skillicons.dev/icons?i=python" alt="Python"></p>
 
+📱 Mobile
+<p align="left"><img src="https://skillicons.dev/icons?i=kotlin" /></p>
+
 💾 Banco de dados
 <p align="left"><img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite"> <img src="https://skillicons.dev/icons?i=postgres" height="45" alt="PostgreSQL" /><img src="https://skillicons.dev/icons?i=mysql" height="45" alt="MySQL" /></p>
 
