@@ -48,10 +48,9 @@ Desenvolvedor apaixonado por tecnologia, construção de aplicações e aprendiz
     🎨 Lunacy
     🖌️ GIMP
     ✒️ Inkscape
-    🎨 Figma
 
 HTML5 • CSS3 • SASS • Bootstrap • Tailwind
 JavaScript • TypeScript
 React •
-Python • Django
+Python • Django • Java • Spring • Angular • PHP • Laravel
 
