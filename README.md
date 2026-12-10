@@ -10,10 +10,10 @@ Desenvolvedor apaixonado por tecnologia, construção de aplicações e aprendiz
 <p align="left"> <img src="https://skillicons.dev/icons?i=html" height="45" alt="HTML5" /> <img src="https://skillicons.dev/icons?i=css" height="45" alt="CSS3" /> <img src="https://skillicons.dev/icons?i=sass" height="45" alt="SASS" /> <img src="https://skillicons.dev/icons?i=bootstrap" height="45" alt="Bootstrap" />
 <img src="https://skillicons.dev/icons?i=tailwind" height="45" alt="Tailwind CSS" /> <img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript" /> <img src="https://skillicons.dev/icons?i=ts" height="45" alt="TypeScript" /> <img src="https://skillicons.dev/icons?i=react" height="45" alt="React" /> <img src="https://skillicons.dev/icons?i=nextjs" alt="NextJS" /> </p>
 ⚙️ Back-End
-<p align="left"><img src="https://skillicons.dev/icons?i=php" alt="PHP"> <img src="https://skillicons.dev/icons?i=laravel" alt="Laravel"> </p>
+<p align="left"><img src="https://skillicons.dev/icons?i=php" alt="PHP"> <img src="https://skillicons.dev/icons?i=laravel" alt="Laravel"> <img src="https://skillicons.dev/icons?i=java" alt="Java"> <img src="https://skillicons.dev/icons?i=python" alt="Python"> <img src="https://skillicons.dev/icons?i=django" alt="Django"></p>
 💻 Linguagens
 
-<p align="left"> <img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript" /> <img src="https://skillicons.dev/icons?i=ts" height="45" alt="TypeScript" /> <img src="https://skillicons.dev/icons?i=php" alt="PHP">></p>
+<p align="left"> <img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript" /> <img src="https://skillicons.dev/icons?i=ts" height="45" alt="TypeScript" /> <img src="https://skillicons.dev/icons?i=php" alt="PHP"> <img src="https://skillicons.dev/icons?i=java" alt="Java"> <img src="https://skillicons.dev/icons?i=python" alt="Python"></p>
 
 💾 Banco de dados
 <p align="left"><img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite"> <img src="https://skillicons.dev/icons?i=postgres" height="45" alt="PostgreSQL" /><img src="https://skillicons.dev/icons?i=mysql" height="45" alt="MySQL" /></p>
