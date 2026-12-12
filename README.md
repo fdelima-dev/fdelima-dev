@@ -16,7 +16,7 @@ Desenvolvedor apaixonado por tecnologia, construção de aplicações e aprendiz
 <p align="left"> <img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript" /> <img src="https://skillicons.dev/icons?i=ts" height="45" alt="TypeScript" /> <img src="https://skillicons.dev/icons?i=php" alt="PHP"> <img src="https://skillicons.dev/icons?i=java" alt="Java"> <img src="https://skillicons.dev/icons?i=python" alt="Python"> <img src="https://skillicons.dev/icons?i=c" alt="C"> <img src="https://skillicons.dev/icons?i=cpp" alt="Cpp"> <img src="https://skillicons.dev/icons?i=rust" alt="Rust"></p>
 
 💾 Banco de dados
-<p align="left"><img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite"> <img src="https://skillicons.dev/icons?i=postgres" height="45" alt="PostgreSQL" /><img src="https://skillicons.dev/icons?i=mysql" height="45" alt="MySQL" /></p>
+<p align="left"><img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite"> <img src="https://skillicons.dev/icons?i=postgres" height="45" alt="PostgreSQL" /> <img src="https://skillicons.dev/icons?i=mysql" height="45" alt="MySQL" /> <img src="https://skillicons.dev/icons?i=mongodb" height="45" alt="MongoDB" /></p>
 
 🐧 Sistema operacional
 <p align="left"><img src="https://skillicons.dev/icons?i=linux" height="45" alt="Linux" /></p>
