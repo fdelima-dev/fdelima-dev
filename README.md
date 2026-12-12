@@ -45,7 +45,7 @@ Desenvolvedor apaixonado por tecnologia, construção de aplicações e aprendiz
     ✒️ Inkscape
 
 HTML5 • CSS3 • SASS • Bootstrap • Tailwind
-JavaScript • TypeScript
+JavaScript • TypeScript •
 React •
-Python • Django • Java • Spring • Angular • PHP • Laravel
+Python • Django • Java • Spring • Angular • PHP • Laravel • Vue • Nuxt • Ruby
 
