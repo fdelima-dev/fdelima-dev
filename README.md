@@ -18,7 +18,7 @@ Desenvolvedor apaixonado por tecnologia, construção de aplicações e aprendiz
 <p align="left">
 <img src="https://skillicons.dev/icons?i=kotlin" alt="KOTLIN" /></p>
 💾 Banco de dados
-<p align="left"><img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite"> <img src="https://skillicons.dev/icons?i=postgres" height="45" alt="PostgreSQL" /> <img src="https://skillicons.dev/icons?i=mysql" height="45" alt="MySQL" /> <img src="https://skillicons.dev/icons?i=mongodb" height="45" alt="MongoDB" /></p>
+<p align="left"> <img src="https://skillicons.dev/icons?i=postgres" height="45" alt="PostgreSQL" /> <img src="https://skillicons.dev/icons?i=mysql" height="45" alt="MySQL" /> <img src="https://skillicons.dev/icons?i=mongodb" height="45" alt="MongoDB" /></p>
 
 🐧 Sistema operacional
 <p align="left"><img src="https://skillicons.dev/icons?i=linux" height="45" alt="Linux" /></p>
