@@ -48,6 +48,6 @@ Desenvolvedor apaixonado por tecnologia, construção de aplicações e aprendiz
 
 HTML5 • CSS3 • SASS • Bootstrap • Tailwind
 JavaScript • TypeScript •
-React •
-Python • Django • Java • Spring • Angular • PHP • Laravel • Vue • Nuxt • Ruby
+React • Java •
+Python • PHP • Laravel
 
