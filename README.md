@@ -16,7 +16,7 @@ Desenvolvedor apaixonado por tecnologia, construção de aplicações e aprendiz
 <p align="left"> <img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript" /> <img src="https://skillicons.dev/icons?i=ts" height="45" alt="TypeScript" /></p>
 
 💾 Banco de dados
-<p align="left"> <img src="https://skillicons.dev/icons?i=postgres" height="45" alt="PostgreSQL" /> </p>
+<p align="left"> <img src="https://skillicons.dev/icons?i=postgres" height="45" alt="PostgreSQL" /> <img src="https://skillicons.dev/icons?i=mongodb" height="45" alt="MongoDB" />  </p>
 
 🐧 Sistema operacional
 <p align="left"><img src="https://skillicons.dev/icons?i=linux" height="45" alt="Linux" /></p>
