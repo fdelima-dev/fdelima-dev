@@ -10,13 +10,13 @@ Desenvolvedor apaixonado por tecnologia, construção de aplicações e aprendiz
 <p align="left"> <img src="https://skillicons.dev/icons?i=html" height="45" alt="HTML5" /> <img src="https://skillicons.dev/icons?i=css" height="45" alt="CSS3" />  <img src="https://skillicons.dev/icons?i=sass" height="45" alt="SASS" />
 <img src="https://skillicons.dev/icons?i=tailwind" height="45" alt="Tailwind CSS" /> <img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript" /> <img src="https://skillicons.dev/icons?i=ts" height="45" alt="TypeScript" /> <img src="https://skillicons.dev/icons?i=react" height="45" alt="React" /> <img src="https://skillicons.dev/icons?i=nextjs" alt="NextJS" /> <img src="https://skillicons.dev/icons?i=angular" alt="Angular" /></p>
 ⚙️ Back-End
-<p align="left"> <img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript" /> <img src="https://skillicons.dev/icons?i=ts" height="45" alt="TypeScript" /> <img src="https://skillicons.dev/icons?i=nodejs" height="45" alt="NodeJS" /> <img src="https://skillicons.dev/icons?i=nest" height="45" alt="NestJS" /> <img src="https://skillicons.dev/icons?i=java" height="45" alt="Java" /> <img src="https://skillicons.dev/icons?i=spring" height="45" alt="Spring" /></p>
+<p align="left"> <img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript" /> <img src="https://skillicons.dev/icons?i=ts" height="45" alt="TypeScript" /> <img src="https://skillicons.dev/icons?i=nodejs" height="45" alt="NodeJS" /> <img src="https://skillicons.dev/icons?i=nest" height="45" alt="NestJS" /> <img src="https://skillicons.dev/icons?i=java" height="45" alt="Java" /> <img src="https://skillicons.dev/icons?i=spring" height="45" alt="Spring" /> <img src="https://skillicons.dev/icons?i=php" height="45" alt="PHP" /> <img src="https://skillicons.dev/icons?i=laravel" height="45" alt="Laravel" /></p>
 💻 Linguagens
 
-<p align="left"> <img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript" /> <img src="https://skillicons.dev/icons?i=ts" height="45" alt="TypeScript" /> <img src="https://skillicons.dev/icons?i=java" height="45" alt="Java" /> </p>
+<p align="left"> <img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript" /> <img src="https://skillicons.dev/icons?i=ts" height="45" alt="TypeScript" /> <img src="https://skillicons.dev/icons?i=java" height="45" alt="Java" /> <img src="https://skillicons.dev/icons?i=php" height="45" alt="PHP" /></p>
 
 💾 Banco de dados
-<p align="left"> <img src="https://skillicons.dev/icons?i=postgres" height="45" alt="PostgreSQL" /> <img src="https://skillicons.dev/icons?i=mongodb" height="45" alt="MongoDB" />  </p>
+<p align="left"> <img src="https://skillicons.dev/icons?i=mysql" height="45" alt="MySQL" /> <img src="https://skillicons.dev/icons?i=postgres" height="45" alt="PostgreSQL" /> <img src="https://skillicons.dev/icons?i=mongodb" height="45" alt="MongoDB" />  </p>
 
 🐧 Sistema operacional
 <p align="left"><img src="https://skillicons.dev/icons?i=linux" height="45" alt="Linux" /></p>
